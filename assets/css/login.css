@@ -1,0 +1,64 @@
+.form-container{
+    margin: 50px;
+    width: 50%;
+    min-width: 425px;
+    padding: 20px;
+    border: 5px solid white;
+    border-radius: 25px;
+    background-color: white;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+}
+.form-container h1{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.login-form{
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form input{
+    background-color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    border: 1px solid black;
+}
+.show-password-container{
+    display: flex;
+    flex-direction: row;
+}
+.checkbox-container{
+margin-left: 0;
+margin-right: 10px;
+}
+.sign-in-btn{
+    margin-left: auto;
+    margin-right: auto;
+    
+    background-color: rgb(0, 59, 149);
+    border: none;
+    border-radius: 10px ;
+    color: white;
+    font-size: 20px;
+    width: 50%;
+    height: 35px;
+}
+.sign-in-btn:hover{
+    cursor: pointer;
+    background-color: rgb(26, 79, 159)
+}
+
+.error-message{
+    margin-left: auto;
+    margin-right:auto ;
+    color: red;
+}

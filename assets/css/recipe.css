@@ -1,0 +1,130 @@
+.outer-container {
+    margin: 15px;
+    width: 60%;
+    min-width: 425px;
+    padding: 20px;
+    border: 5px solid white;
+    border-radius: 50px;
+    background-color: white;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-info-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.title-likes-container {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.title {
+    width: 70%;
+}
+
+.likes-btn-container {
+
+    display: flex;
+    align-items: center;
+}
+
+.totalLikes {
+    font-size: 20px;
+}
+
+.like-btn {
+    border: none;
+    background-color: white;
+    width: 60px;
+    height: 60px;
+}
+
+.hand {
+    width: 30px;
+    height: 50px;
+    color: rgb(0, 59, 149);
+}
+
+.creator {
+    width: 80%;
+    margin-bottom: 30px;
+}
+
+.image-container {
+    display: flex;
+}
+
+.image {
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+
+.recipe-contents {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ingredients {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.instructions {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+.comment-container {
+    justify-self: center;
+    width: 60%;
+    min-width: 425px;
+}
+
+.comment-area {
+    resize: vertical;
+    height: 100px;
+    width: 100%;
+}
+
+.submit-comment-btn {
+    border: none;
+    background-color: rgb(0, 59, 149);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 20px;
+
+}
+
+.comment-avatar {
+    max-width: 40px;
+    border-radius: 20px;
+}
+
+.comments-container {
+    width: 60%;
+    justify-self: center;
+}
+
+.comments {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0px;
+}
