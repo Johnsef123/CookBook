@@ -91,6 +91,7 @@ if (isset($_SESSION['user_id'])) {
         </div>
 
     </div>
+    
     <?php if (isset($_SESSION['user_id'])): ?>
 
         <div class="comment-container">

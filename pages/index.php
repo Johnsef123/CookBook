@@ -3,11 +3,6 @@
 session_start();
 require '../config/db.php';
 
-include '../components/header.php';
-
-
-
-
 $stmt = $pdo->query
 ("SELECT recipes.*, users.username 
 FROM recipes 
@@ -16,6 +11,8 @@ ORDER BY recipes.created_at DESC");
 
 $recipes = $stmt->fetchAll();
 ?>
+
+<?php include '../components/header.php';?>
 <div class="page-container">
     <div class="recipe-card-container">
         <?php foreach ($recipes as $recipe): ?>
@@ -53,8 +50,6 @@ $recipes = $stmt->fetchAll();
                 </div>
 
             </div>
-
-
         <?php endforeach; ?>
     </div>
 </div>

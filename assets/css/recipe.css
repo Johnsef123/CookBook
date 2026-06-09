@@ -45,6 +45,9 @@
     width: 60px;
     height: 60px;
 }
+.like-btn:hover{
+    cursor: pointer;
+}
 
 .hand {
     width: 30px;

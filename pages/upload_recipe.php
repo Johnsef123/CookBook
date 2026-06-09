@@ -23,6 +23,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     exit;
 }
 ?>
+
+
 <?php include '../components/header.php'; ?>
 <div class="page-container">
     <div class="upload-form-container">

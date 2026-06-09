@@ -8,10 +8,10 @@
     <link rel="stylesheet" href="../assets/css/index.css">
     <link rel="stylesheet" href="/CookBook/assets/css/login.css">
     <link rel="stylesheet" href="/CookBook/assets/css/register.css">
-    
-<link rel="stylesheet" href="/CookBook/assets/css/recipe.css">
-<link rel="stylesheet" href="/CookBook/assets/css/upload_recipe.css">
-<link rel="stylesheet" href="/CookBook/assets/css/profile.css">
+
+    <link rel="stylesheet" href="/CookBook/assets/css/recipe.css">
+    <link rel="stylesheet" href="/CookBook/assets/css/upload_recipe.css">
+    <link rel="stylesheet" href="/CookBook/assets/css/profile.css">
 </head>
 
 <body>
@@ -26,7 +26,7 @@
                 <div class="second-list">
                     <a href="upload_recipe.php">Upload Recipe</a>
                     <a href="profile.php">Profile</a>
-                    <a class="logout" href="logout.php">Sign Out</a>
+                    <a class="logout" href="../actions/logout.php">Sign Out</a>
                 </div>
 
             <?php else: ?>
